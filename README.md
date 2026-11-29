@@ -1,23 +1,46 @@
-# Sistema de Cadastro Acadêmico 🎓🐍
+# Sistema de Cadastro Acadêmico
 
-**Equipe:** Pitica Tech  
-**Instituição:** IFMA - Campus Santa Inês  
-**Tecnologias:** Python 3, SQLite, Arquitetura DAO, UML  
+**Equipe:** Pitica Tech🔥🔥🔥
 
-## 👥 Integrantes
-* [Nome Completo do Integrante 1 - Líder]
-* [Nome Completo do Integrante 2]
-* [Nome Completo do Integrante 3]
-* [Nome Completo do Integrante 4]
+## Componentes
+* Luís Eduardo 
+* Guilherme Oliveira 
+* Marcelo Henrique 
+* Daniel de Almeida 
 
-## 📋 Sobre o Projeto
+## sobre o Projeto
 Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quatro pilares da Programação Orientada a Objetos (**Abstração, Encapsulamento, Herança e Polimorfismo**) integrados a um banco de dados relacional **SQLite** por meio do padrão arquitetural **DAO (Data Access Object)**.
 
-### Funcionalidades Implementadas (CRUD Completo)
+### Funcionalidades
 * **Create (`cadastrarPessoa`):** Cadastro de `Aluno` (com matrícula) e `Professor` (com disciplina) reaproveitando a superclasse abstrata `Pessoa` via `super().__init__()`.
 * **Read (`Listar` e `buscar_pessoa`):** Listagem geral com saída polimórfica (`SeApresentar()`) e busca filtrada por ID, nome ou matrícula.
 * **Update (`atualizar`):** Edição de nome, idade e altura de registros existentes no banco de dados.
 * **Delete (`deletar`):** Remoção permanente de registros pelo ID.
+
+## 🚀 Como Executar o Projeto
+
+### Pré-requisitos
+* **Python 3.8** ou superior instalado na máquina (o módulo `sqlite3` já vem embutido na biblioteca padrão do Python, não sendo necessário instalar pacotes externos).
+
+### Passo a Passo
+1. Clone o repositório e acesse a pasta `src/`:
+   ```bash
+   git clone [https://github.com/](https://github.com/)[SEU-USUARIO]/sistema-cadastro-academico.git
+   cd sistema-cadastro-academico/src
+
+2. Execute a aplicação principal via terminal:
+
+   **Windows**
+   ```bash
+
+    python main.py
+
+**Linux ou maczin**
+    ```bash
+    
+    python3 main.py
+
+3 Banco de Dados Automático: Na primeira execução, o sistema executará o script `database/schema.sql` e criará automaticamente o arquivo `database/academico.db` com a tabela pessoas pronta para uso.
 
 ## 📂 Estrutura do Repositório
 ```text
