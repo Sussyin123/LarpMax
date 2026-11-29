@@ -25,7 +25,7 @@ Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quat
 ### Passo a Passo
 1. Clone o repositório e acesse a pasta `src/`:
    ```bash
-   git clone [https://github.com/](https://github.com/)[SEU-USUARIO]/sistema-cadastro-academico.git
+   git clone [https://github.com/](https://github.com/)Sussyin123/sistema-cadastro-academico.git
    cd sistema-cadastro-academico/src
 
 2. Execute a aplicação principal via terminal:
