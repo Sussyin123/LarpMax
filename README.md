@@ -17,7 +17,7 @@ Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quat
 * **Update (`atualizar`):** Edição de nome, idade e altura de registros existentes no banco de dados.
 * **Delete (`deletar`):** Remoção permanente de registros pelo ID.
 
-## 🚀 Como Executar o Projeto
+##  Como Executar o Projeto
 
 ### Pré-requisitos
 * **Python 3.8** ou superior instalado na máquina (o módulo `sqlite3` já vem embutido na biblioteca padrão do Python, não sendo necessário instalar pacotes externos).
@@ -25,8 +25,8 @@ Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quat
 ### Passo a Passo
 1. Clone o repositório e acesse a pasta `src/`:
    ```bash
-   git clone [https://github.com/](https://github.com/)Sussyin123/sistema-cadastro-academico.git
-   cd sistema-cadastro-academico/src
+   git clone [https://github.com/](https://github.com/)Sussyin123/LarpMax.git
+   cd LarpMax/sistema-cadastro-academico/src
 
 2. Execute a aplicação principal via terminal:
 
@@ -42,7 +42,7 @@ Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quat
 
 3 Banco de Dados Automático: Na primeira execução, o sistema executará o script `database/schema.sql` e criará automaticamente o arquivo `database/academico.db` com a tabela pessoas pronta para uso.
 
-## 📂 Estrutura do Repositório
+## Estrutura do Repositório
 ```text
 sistema-cadastro-academico/
 ├── README.md
