@@ -36,7 +36,7 @@ Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quat
     python main.py
 
 **Linux ou maczin**
-    ```bash
+                      ```bash
     
     python3 main.py
 
