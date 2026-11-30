@@ -1,1 +1,0 @@
-# Inicializacao do pacote
