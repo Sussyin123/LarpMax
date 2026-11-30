@@ -9,7 +9,7 @@
 * Daniel de Almeida 
 
 ## sobre o Projeto
-Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quatro pilares da Programação Orientada a Objetos (**Abstração, Encapsulamento, Herança e Polimorfismo**) integrados a um banco de dados relacional **SQLite** por meio do padrão arquitetural **DAO (Data Access Object)**.
+Sistema de gerenciamento acadêmico desenvolvido em **Python** aplicando os quatro pilares da Programação Orientada a Objetos  integrados a um banco de dados relacional **SQLite** por meio do padrão arquitetural.
 
 ### Funcionalidades
 * **Create (`cadastrarPessoa`):** Cadastro de `Aluno` (com matrícula) e `Professor` (com disciplina) reaproveitando a superclasse abstrata `Pessoa` via `super().__init__()`.
